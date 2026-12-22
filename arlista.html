@@ -51,6 +51,24 @@
  .mobile-head .video-btn{background:#e8d6b5;color:#69440e;border:1px solid #b28a47;box-shadow:none;padding:6px 10px;font-size:12px;font-weight:800}
  .mobile-head .video-btn:hover,.mobile-head .video-btn:focus-visible{background:#dfc79c;color:#57380b}
 }
+
+/* Compact mobile price-list introduction */
+@media(max-width:760px){
+ .hero{padding:16px 18px!important;min-height:0!important;margin-bottom:12px!important}
+ .hero h1{font-size:28px;line-height:1.12;margin:0 0 5px}
+ .hero p{font-size:15px;line-height:1.3;margin:5px 0 0}
+ .hero .kicker{font-size:11px;margin-bottom:5px}
+ .hero .badge{font-size:12px;padding:4px 9px;margin-top:8px}
+ .notice{margin:10px 0;padding:10px 13px}
+ .actions{margin:10px 0}
+ .pdf-button,.pdf-download .button{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;background:#f4ecdf!important;color:#69440e!important;border:1px solid #b28a47!important;box-shadow:none!important;padding:10px 12px!important;font-size:15px;text-align:center;border-radius:12px}
+ .pdf-download{margin:10px 0}
+ .search{padding:11px 12px}
+ .category-nav{display:flex;flex-wrap:nowrap;gap:6px;margin:12px 0}
+ .category-nav a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;background:#f4ecdf;color:#69440e;border:1px solid #b28a47;padding:10px 4px;font-size:12px;line-height:1.3;text-align:center;border-radius:10px}
+ .category-nav a:hover,.category-nav a:focus-visible,.category-nav a[aria-current="location"]{background:#e2c58f;color:#49300b}
+ .product-row .promo-tag{display:none!important}
+}
 </style>
 </head>
 <body>
@@ -133,5 +151,8 @@ const mp=text('div','','mobile-price');mp.append(document.createTextNode(get(r,'
 
  fetch(CSV+'?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.text()}).then(s=>{const rows=parseCSV(s);if(rows.length<2)throw Error('Üres CSV');render(rows)}).catch(e=>{status.textContent='Az árlista nem tölthető be. Lehetséges, hogy a külső CSV kiszolgálója nem engedélyezi a közvetlen betöltést.';const a=document.createElement('a');a.href='https://preturi.depozit-hainesecond.ro/hu.html';a.textContent='Árlista megnyitása';content.replaceChildren(a);console.error('Árlista betöltési hiba:',e)});
 })();
+</script>
+<script>
+(()=>{const nav=document.querySelector('.category-nav');if(!nav)return;const links=[...nav.querySelectorAll('a[href^="#"]')];function mark(){const hash=location.hash;const selected=links.find(a=>a.getAttribute('href')===hash)||links[0];links.forEach(a=>{if(a===selected)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}nav.addEventListener('click',e=>{const a=e.target.closest('a');if(!links.includes(a))return;links.forEach(l=>{if(l===a)l.setAttribute('aria-current','location');else l.removeAttribute('aria-current')})});window.addEventListener('hashchange',mark);mark()})();
 </script>
 </body></html>
