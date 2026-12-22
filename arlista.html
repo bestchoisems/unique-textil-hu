@@ -24,6 +24,25 @@
 @media(max-width:760px){
 .price-list-wrap{padding:0;border:0;background:#efefed}.price-table-scroll{display:none}.mobile-products{display:grid;gap:10px}.mobile-product{background:white;border:1px solid #d4cfc5;border-radius:12px;overflow:hidden;box-shadow:0 3px 8px #00000012}.mobile-head{background:#131313;color:white;padding:11px 10px;border-bottom:2px solid #d9ad54;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;align-items:start}.mobile-title{display:flex;align-items:center;gap:7px;min-width:0;font-size:15px;line-height:1.3;font-weight:700;overflow-wrap:anywhere}.mobile-title .product-icon{width:24px;height:24px;flex:0 0 24px;color:#efc36b}.mobile-price{text-align:right;white-space:nowrap;line-height:1.4;color:#efc36b;font-size:16px;font-weight:800}.mobile-weight{color:#ccc;font-size:11px;font-weight:400}.mobile-old{display:block;color:#bbb;text-decoration:line-through;font-size:11px;font-weight:400}.mobile-desc{padding:10px;color:#333;font-size:14px;line-height:1.4}.mobile-head .video-btn{grid-column:1/-1;justify-self:start;padding:6px 10px;font-size:12px}.category-section{margin:20px 0}
 }
+
+/* Champagne mobile palette */
+@media(max-width:760px){
+ .mobile-head{background:#f4ecdf;color:#28241e;border-bottom-color:#d3a44e}
+ .mobile-title .product-icon{color:#94671c}
+ .mobile-price{color:#805619}
+ .mobile-weight{color:#655b50}
+ .mobile-old{color:#71675b}
+ .mobile-price:has(.mobile-old){color:#a51c16}
+}
+
+/* Mobile typography */
+@media(max-width:760px){
+ .mobile-title{font-size:17px}
+ .mobile-price{font-size:19px;white-space:nowrap}
+ .mobile-weight{font-size:13px}
+ .mobile-desc{font-size:15px}
+ .mobile-head .video-btn{font-size:12px}
+}
 </style>
 </head>
 <body>
