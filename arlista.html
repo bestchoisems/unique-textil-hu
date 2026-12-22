@@ -85,6 +85,29 @@
 #videoModal iframe{display:block;width:100%;height:100%;}
 #videoModal :is(.video-fallback,.video-external){flex:none;margin:0;text-align:center;line-height:1.4;}
 </style>
+
+<style>
+@media(max-width:760px){
+ .product-row td.product-name .video-button{margin-top:3px;padding:4px 10px;min-height:26px;line-height:1.2}
+ .mobile-head:has(.video-btn){row-gap:3px;padding-bottom:7px}
+ .mobile-head .video-btn{padding:4px 10px;min-height:26px;line-height:1.2}
+}
+</style>
+<style id="desktop-refresh">
+@media screen and (min-width:761px){
+body{background:#f8f6f2;color:#28241e}
+.quick-nav,.category-nav{position:sticky;top:0;z-index:20;background:#f8f6f2;padding:10px 0;margin:10px 0;gap:10px}
+.quick-nav a,.category-nav a{background:#f4ecdf;color:#69440e;border:1px solid #b28a47;border-radius:10px;font-size:16px;font-weight:750;padding:12px;min-width:0}
+.quick-nav a:hover,.category-nav a:hover,.quick-nav a[aria-current="location"],.category-nav a[aria-current="location"]{background:#e2c58f;color:#49300b}
+.pdf-button,.pdf-download .button{background:#f4ecdf!important;color:#69440e!important;border:1px solid #b28a47!important;box-shadow:none!important}
+.category-section{scroll-margin-top:85px}
+.product-icon{display:inline-block;width:28px;height:28px;flex:0 0 28px;color:#94671c;vertical-align:middle}
+.video-button,.video-btn{background:#e8d6b5;color:#69440e;border:1px solid #b28a47;box-shadow:none;font-size:12px;font-weight:750;padding:7px 12px;border-radius:7px}
+.video-button:hover,.video-btn:hover{background:#dfc79c;color:#57380b}
+}
+@media screen and (min-width:761px){
+main{max-width:1450px!important;width:calc(100% - 48px);margin-inline:auto}.price-list-wrap{background:transparent;border:0;padding:0}.price-table-scroll{border:1px solid #dfd4c2;border-radius:12px;background:white;overflow:hidden}.price-table th{background:#f4ecdf;color:#805619;font-size:15px}.price-table td,.price-table th{padding:12px 18px;vertical-align:middle;border-bottom:1px solid #e6d9c2}.price-table td:first-child{width:60%;font-size:17px}.price-table .desc{font-size:15px;color:#655b50;margin-left:38px}.price-table td:nth-child(2),.price-table th:nth-child(2),.price-table td:nth-child(4),.price-table th:nth-child(4){display:none}.price-table td:nth-child(3){text-align:right;color:#805619;font-size:19px;font-weight:800}.price-table th:nth-child(3){text-align:right}.price-table td:nth-child(5){width:130px;text-align:right}.price-table tr:nth-child(even){background:#faf7f0}.price-table tr:hover{background:#f5ead6}.desktop-title{display:flex;align-items:center;gap:10px}.desktop-weight{font-size:14px;color:#655b50;font-weight:400}.desktop-promo-details{display:flex;justify-content:flex-end;gap:10px;font-size:13px}.desktop-promo-details .old-price{font-size:13px}.desktop-discount{color:#a51c16;font-weight:800}.price-table td .sale-price{color:#a51c16}.price-table td>.old-price{display:none}.category-nav{position:sticky;top:0}.category-section{scroll-margin-top:85px}
+} @media(max-width:760px),print{.desktop-weight,.desktop-promo-details{display:none!important}} @media print{.desktop-title .product-icon{display:none}}</style>
 </head>
 <body>
 <header class="site-top"><a class="brand" href="index.html">UNIQUE TEXTIL Kft.<small>Kanadai használtruha nagykereskedés · Nyíregyháza</small></a><div class="mobile-nav-bar"><button class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-navigation">☰ Menü</button><a class="mobile-lang-btn" href="https://depozit-hainesecond.ro/" lang="ro" aria-label="Román nyelvű weboldal"><img src="https://flagcdn.com/w40/ro.png" alt="" width="24" height="16"> RO</a></div><nav class="site-nav" id="main-navigation" aria-label="Főmenü"><a href="index.html">Főoldal</a><a href="akciok.html">Akciók</a><a href="arlista.html" aria-current="page">Árlista</a><a href="termekvideok.html">Termékvideók</a><a href="szallitas.html">Szállítás</a><a href="kapcsolat.html">Kapcsolat</a><a class="lang desktop-lang-btn" href="https://depozit-hainesecond.ro/" lang="ro">🇷🇴 Română</a></nav></header>
@@ -112,7 +135,7 @@ function clothingIcon(name,description){
  [/trening sintetic|mix treninguri/, 'M4 3H13L16 7 19 3H28L31 12 25 15 23 10V18H9V10L7 15 1 12Z M10 21H22L24 30H18L16 24 14 30H8Z'],
  [/pantaloni de schi cu bretele/, 'M10 2H13V9H19V2H22V10L26 30H18L16 17 14 30H6L10 10Z M10 10H22 M13 12H19V16H13Z'],
  [/pantaloni de schi/, 'M8 3H24L27 29H18L16 14 14 29H5Z M8 7H24 M7 21H14 M18 21H25'],
- [/halloween/, 'M16 2L5 12 10 12 2 29H30L22 12H27Z M12 17H13 M19 17H20 M13 22Q16 25 19 22'],
+ [/halloween|carnaval/, 'M3 9Q9 5 16 11Q23 5 29 9L27 19Q24 25 19 20L16 17 13 20Q8 25 5 19Z M7 12Q11 10 13 15Q9 17 7 12Z M19 15Q21 10 25 12Q23 17 19 15Z M3 9L1 5 M29 9L31 5'],
  [/medical/, 'M11 3L4 7 1 14 8 18 10 13V29H22V13L24 18 31 14 28 7 21 3 16 11Z M16 14V22 M12 18H20'],
  [/haine indiene/, 'M11 2L5 6 2 19 7 21 10 12 8 30H24L22 12 25 21 30 19 27 6 21 2 M11 2L16 9 21 2 M16 9V24 M9 26H23'],
  [/costume de baie/, 'M10 2H13V8Q16 13 19 8V2H22L24 12Q20 18 25 23L20 30 16 24 12 30 7 23Q12 18 8 12Z'],
@@ -123,12 +146,13 @@ function clothingIcon(name,description){
  [/sort|pantaloni scurti/, 'M7 4H25L28 21H18L16 13 14 21H4Z M7 8H25 M16 8V13'],
  [/blugi/, 'M8 3H24L26 29H18L16 13 14 29H6Z M8 7H24 M9 8Q9 13 14 13 M23 8Q23 13 18 13 M16 7V13'],
  [/tricou golf|polo/, 'M11 3L4 7 1 13 8 17 10 12V29H22V12L24 17 31 13 28 7 21 3 M11 3L10 9 16 6 22 9 21 3 M16 6V15 M16 10H17 M16 13H17'],
- [/tricou.*l\/s|tricou.*maneca lunga|tricouri.*maneca lunga/, 'M11 3L4 7 1 18 7 20 10 12V29H22V12L25 20 31 18 28 7 21 3 M11 3Q16 10 21 3 M16 7V13'],
+ [/tricou.*l\/s|tricou.*maneca lunga|tricouri.*maneca lunga/, 'M11 3L4 6 1 26 7 28 10 14V29H22V14L25 28 31 26 28 6 21 3 M11 3Q16 10 21 3 M2 23L8 25 M24 25L30 23'],
  [/geci|geaca|softshell/, 'M11 3L4 7 1 19 7 21 10 13V29H22V13L25 21 31 19 28 7 21 3 M11 3L16 10 21 3 M16 10V29 M11 21H14 M18 21H21'],
  [/bluz.*trening|bluze sport/, 'M11 3L4 7 1 18 7 20 10 12V29H22V12L25 20 31 18 28 7 21 3 M11 3Q16 10 21 3 M16 7V29 M10 26H22'],
  [/bluze.*elegante|bluze femei poly/, 'M11 3L4 7 1 17 7 20 10 12 8 29H24L22 12 25 20 31 17 28 7 21 3 M11 3L16 12 21 3 M16 12V29'],
  [/imbracaminte sport|^sport/, 'M4 3H13L16 7 19 3H28L31 12 25 15 23 10V18H9V10L7 15 1 12Z M10 21H22L24 30H18L16 24 14 30H8Z'],
 
+ [/bluz.*polar|polar.*bluz/, 'M11 3L4 6 1 25 7 27 10 15V29H22V15L25 27 31 25 28 6 21 3 M11 3L16 7 21 3 M16 7V15 M13 15H19 M10 26H22'],
  [/halat|bathrobe/, 'M10 3L4 6 1 17 6 19 9 12 7 29H25L23 12 26 19 31 17 28 6 22 3 16 13Z M9 20H23 M16 20V29'],
  [/pantalon|blugi|jeans|colant|bermud|shorts|capri/, 'M8 3H24L26 29H18L16 13 14 29H6Z M8 7H24 M16 7V13'],
  [/fusta/, 'M11 3H21L28 28H4Z M10 7H22 M13 9L10 26 M19 9L22 26'],
@@ -160,7 +184,7 @@ function clothingIcon(name,description){
 const card=text('article','','mobile-product'),head=text('div','','mobile-head'),titleEl=text('div','','mobile-title');
 const iconName=get(r,'RO produs')||get(r,'produs');const iconDesc=get(r,'RO descriere')||get(r,'descriere');
 titleEl.innerHTML=clothingIcon(iconName||get(r,'HU termék'),iconDesc||get(r,'HU leírás'));titleEl.append(text('span',get(r,'HU termék')));head.append(titleEl);
-const mp=text('div','','mobile-price');mp.append(document.createTextNode(get(r,'ár/bála')));if(get(r,'kg'))mp.append(text('span',' ('+get(r,'kg')+' kg)','mobile-weight'));if(key==='promo'&&get(r,'Régi ár HUF')){const oldValue=get(r,'Régi ár HUF'), details=text('div','','mobile-promo-details');details.append(text('span',oldValue,'mobile-old'));const parsePrice=v=>Number(String(v).replace(/[^0-9]/g,''));const previous=parsePrice(oldValue),current=parsePrice(get(r,'ár/bála'));if(previous>current&&current>0)details.append(text('span','−'+Math.round((previous-current)/previous*100)+'%','mobile-discount'));mp.append(details);}head.append(mp);if(id){const b=text('button','▶ Videó','video-btn');b.type='button';b.dataset.videoId=id;head.append(b)}card.append(head);if(get(r,'HU leírás'))card.append(text('div',get(r,'HU leírás'),'mobile-desc'));cards.append(card);
+const mp=text('div','','mobile-price');mp.append(document.createTextNode(get(r,'ár/bála')));if(get(r,'kg'))mp.append(text('span',' ('+get(r,'kg')+' kg)','mobile-weight'));if(key==='promo'&&get(r,'Régi ár HUF')){const oldValue=get(r,'Régi ár HUF'), details=text('div','','mobile-promo-details');details.append(text('span',oldValue,'mobile-old'));const parsePrice=v=>Number(String(v).replace(/[^0-9]/g,''));const previous=parsePrice(oldValue),current=parsePrice(get(r,'ár/bála'));if(previous>current&&current>0)details.append(text('span','−'+Math.round((previous-current)/previous*100)+'%','mobile-discount'));mp.append(details);}head.append(mp);const desktopTitle=text('div','','desktop-title');desktopTitle.innerHTML=clothingIcon(iconName||get(r,'HU termék'),iconDesc||get(r,'HU leírás'));desktopTitle.append(name.querySelector('strong'));name.prepend(desktopTitle);if(get(r,'kg'))price.lastElementChild.append(text('span',' ('+get(r,'kg')+' kg)','desktop-weight'));const promoDetails=mp.querySelector('.mobile-promo-details');if(promoDetails){const details=promoDetails.cloneNode(true);details.className='desktop-promo-details';details.querySelector('.mobile-old').className='old-price';const discount=details.querySelector('.mobile-discount');if(discount)discount.className='desktop-discount';price.append(details);}if(id){const b=text('button','▶ Videó','video-btn');b.type='button';b.dataset.videoId=id;head.append(b)}card.append(head);if(get(r,'HU leírás'))card.append(text('div',get(r,'HU leírás'),'mobile-desc'));cards.append(card);
 }table.append(tbody);wrap.append(table);section.append(wrap,cards);content.append(section)}status.textContent=active.length+' aktív termék';}
  const modal=document.getElementById('videoModal'),frame=document.getElementById('videoFrame'),close=document.getElementById('closeVideo'),external=document.getElementById('videoExternal');let previous=null;function closeModal(){modal.hidden=true;frame.removeAttribute('src');document.body.style.overflow='';previous?.focus({preventScroll:true})}document.addEventListener('click',e=>{const btn=e.target.closest('[data-video-id]');if(btn){previous=btn;const id=btn.dataset.videoId;frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0';external.href='https://www.youtube.com/watch?v='+id;modal.hidden=false;document.body.style.overflow='hidden';close.focus({preventScroll:true})}else if(e.target===modal||e.target===close)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)closeModal()});
 
